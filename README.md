@@ -21,11 +21,14 @@
   - Automatically defaults to **meters (`m`)** or **feet (`ft`)** based on your Android device's measurement/region settings.
 - **Floating overlay ("Show over other apps")**
   - Keeps live altitude, location name, and coordinates visible on top of other apps.
+  - Automatically takes you to the **Home screen** when the overlay starts (stopping it keeps you inside the app).
   - Runs with a persistent notification that lets you stop the overlay at any time.
   - Syncs automatically with your chosen unit (`m` / `ft`).
 - **Camera with altitude stamp ("Take a photo with altitude stamp")**
   - Built-in multi-camera support: switch between **front**, **ultrawide**, **wide**, **telephoto**, and **external** cameras available on your phone.
-  - Includes fallback **`4× Tele`** zoom support on multi-camera phones (such as Samsung Galaxy S20 Ultra) that restrict direct third-party access to the periscope lens.
+  - Shows **`Telephoto`** **only** when the phone exposes a real telephoto camera (no fake digital-zoom shortcut).
+  - Keeps only the **main uncropped front camera** when a phone exposes cropped/duplicate virtual streams for a single physical front sensor.
+  - **Pinch-to-zoom** directly on the viewfinder with a transient zoom indicator pill (tap the active lens chip to reset zoom).
   - Opens the **front camera** by default (you can switch lenses at any time).
   - **Uncropped native lens ratio:** both the live preview and the saved photo match each lens's original sensor aspect ratio with no cropping.
   - **Top-right adaptive watermark:** stamps altitude, full wrapped location name, coordinates, and the circular app icon on the photo.
@@ -36,9 +39,13 @@
   - Shows a **warning-only** popup when tilted sideways while Android Auto-rotate is off.
   - Supports **left- or right-handed** shutter button placement in landscape mode.
   - Built-in flash toggle (`Off` / `Auto` / `On`) when the active lens has a flash unit.
+- **Offline support & indicator**
+  - Altitude and coordinates keep working offline via GPS satellites (along with camera capture and the floating overlay).
+  - Shows a compact top-left **`No internet`** badge (Wi-Fi and cellular no-internet icons) with a clickable underlined **`details`** popup when offline.
+  - Clears stale place names to **`Unknown location`** immediately when location changes while offline, and resumes lookup automatically when internet returns.
 - **Automatic in-app updates**
   - Checks GitHub Releases on startup for a newer phone version.
-  - Prompts before downloading; shows live download progress and triggers the Android update installer automatically.
+  - Prompts before downloading with **"What's new"** release notes, live download progress, and automatic Android installer launch.
   - Attempts to relaunch the app automatically once the update finishes (with a tap-to-open notification fallback).
 - **Settings menu & About**
   - Top-right overflow menu (`⋮`) with aligned segmented choice pills:
@@ -54,12 +61,13 @@
   - Shows current location info (altitude, location name, coordinates).
   - Discovers **nearby high-altitude places** (mountain passes, viewpoints, and peaks) with elevation, distance, and category.
   - One-tap **Navigate** launch to your preferred navigation app.
+  - Shows a clear message if nearby places cannot load due to an unstable internet connection (while current altitude and coordinates keep working).
 
 ---
 
 ## Installation
 
-- Download **`altitude-latest.apk`** (or grab the latest build from **Releases**) to your Android phone.
+- Download **[altitude-latest.apk](https://github.com/zirafacorp/altitude/releases/latest/download/altitude-latest.apk)** to your Android phone.
 - Tap the downloaded APK and allow **"Install unknown apps"** if prompted.
 - Grant **Location** permission on first launch.
 - Grant **Camera** permission when you tap **Take a photo with altitude stamp**.
@@ -71,6 +79,7 @@
 
 - **Location (`FINE` / `COARSE`)** — measure current altitude and coordinates.
 - **Internet** — look up location names, nearby places on Android Auto, and check for app updates.
+- **Network state (`ACCESS_NETWORK_STATE`)** — detect internet availability for the top-left offline badge.
 - **Camera** — capture photos inside the app with the altitude stamp.
 - **Display over other apps (`SYSTEM_ALERT_WINDOW`)** — show the optional floating altitude window.
 - **Foreground service (location) & notifications** — keep the optional overlay active and notify when updates finish.
