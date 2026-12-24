@@ -4,9 +4,10 @@
 
 ---
 
-## Included APK
+## Download Latest APK
 
-- **Phone (+ Android Auto):** `altitude-latest.apk` — version `2026.12241522`, ~3.5 MB, Android 7.0+ (API 24+)
+- **[Download altitude-latest.apk](https://github.com/zirafacorp/altitude/releases/latest/download/altitude-latest.apk)** — always points to the newest signed release
+- **Current version:** `2026.12241522` (~3.5 MB, Phone + Android Auto, Android 7.0+ / API 24+)
 
 > Targets Android API 37 · Package ID: `com.zirafa.altitude`
 
