@@ -7,7 +7,7 @@
 ## Download Latest APK
 
 - **[Download altitude-latest.apk](https://github.com/zirafacorp/altitude/releases/latest/download/altitude-latest.apk)** — always points to the newest signed release
-- **Current version:** `2026.12241522` (~3.5 MB, Phone + Android Auto, Android 7.0+ / API 24+)
+- **Current version:** `2026.12250112` (~3.3 MB, Phone + Android Auto, Android 7.0+ / API 24+)
 
 > Targets Android API 37 · Package ID: `com.zirafa.altitude`
 
@@ -17,6 +17,7 @@
 
 - **Live altitude tracking**
   - Displays your current altitude with tabular numerals for steady, easy reading.
+  - Shows **GPS altitude accuracy** (e.g. `GPS accuracy ±8 m`) below coordinates in your selected unit (`m` / `ft`) when reported by the device.
   - Shows your resolved place name (city/region/country) and formatted latitude/longitude coordinates.
   - Automatically defaults to **meters (`m`)** or **feet (`ft`)** based on your Android device's measurement/region settings.
 - **Floating overlay ("Show over other apps")**
@@ -31,7 +32,7 @@
   - **Pinch-to-zoom** directly on the viewfinder with a transient zoom indicator pill (tap the active lens chip to reset zoom).
   - Opens the **front camera** by default (you can switch lenses at any time).
   - **Uncropped native lens ratio:** both the live preview and the saved photo match each lens's original sensor aspect ratio with no cropping.
-  - **Top-right adaptive watermark:** stamps altitude, full wrapped location name, coordinates, and the circular app icon on the photo.
+  - **Top-right adaptive watermark:** stamps altitude, full wrapped location name, coordinates, GPS altitude accuracy (when available), and the circular app icon on the photo.
   - Watermark text automatically picks **white text with dark drop shadow** on dark backgrounds or **dark text with light drop shadow** on bright backgrounds (no background pill).
   - Live watermark preview sits inside the top-right corner of the actual uncropped preview frame.
   - Quick **Retake / Save / Share** review screen after each shot; saved photos go to `Pictures/Altitude`.
