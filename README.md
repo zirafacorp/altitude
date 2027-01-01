@@ -7,7 +7,7 @@
 ## Download Latest APK
 
 - **[Download altitude-latest.apk](https://github.com/zirafacorp/altitude/releases/latest/download/altitude-latest.apk)** — always points to the newest signed release
-- **Current version:** `2026.12250112` (~3.3 MB, Phone + Android Auto, Android 7.0+ / API 24+)
+- **Current version:** `2027.01011320` (~3.3 MB, Phone + Android Auto, Android 7.0+ / API 24+)
 
 > Targets Android API 37 · Package ID: `com.zirafa.altitude`
 
@@ -18,7 +18,7 @@
 - **Live altitude tracking**
   - Displays your current altitude with tabular numerals for steady, easy reading.
   - Shows **GPS altitude accuracy** (e.g. `GPS accuracy ±8 m`) below coordinates in your selected unit (`m` / `ft`) when reported by the device.
-  - Shows your resolved place name (city/region/country) and formatted latitude/longitude coordinates.
+  - Shows your resolved place name (neighborhood/district, city, region, country) and formatted latitude/longitude coordinates.
   - Automatically defaults to **meters (`m`)** or **feet (`ft`)** based on your Android device's measurement/region settings.
 - **Floating overlay ("Show over other apps")**
   - Keeps live altitude, location name, and coordinates visible on top of other apps.
