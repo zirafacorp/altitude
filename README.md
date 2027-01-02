@@ -7,7 +7,7 @@
 ## Download Latest APK
 
 - **[Download altitude-latest.apk](https://github.com/zirafacorp/altitude/releases/latest/download/altitude-latest.apk)** — always points to the newest signed release
-- **Current version:** `2027.01011320` (~3.3 MB, Phone + Android Auto, Android 7.0+ / API 24+)
+- **Current version:** `2027.01020255` (~3.4 MB, Phone + Android Auto, Android 7.0+ / API 24+)
 
 > Targets Android API 37 · Package ID: `com.zirafa.altitude`
 
@@ -16,7 +16,8 @@
 ## Core Features (Phone)
 
 - **Live altitude tracking**
-  - Displays your current altitude with tabular numerals for steady, easy reading.
+  - Displays your current **Mean Sea Level (MSL)** altitude (offline EGM96 geoid correction) with tabular numerals for steady, easy reading.
+  - Keeps the phone screen awake while Altitude is open.
   - Shows **GPS altitude accuracy** (e.g. `GPS accuracy ±8 m`) below coordinates in your selected unit (`m` / `ft`) when reported by the device.
   - Shows your resolved place name (neighborhood/district, city, region, country) and formatted latitude/longitude coordinates.
   - Automatically defaults to **meters (`m`)** or **feet (`ft`)** based on your Android device's measurement/region settings.
@@ -47,7 +48,7 @@
 - **Automatic in-app updates**
   - Checks GitHub Releases on startup for a newer phone version.
   - Prompts before downloading with **"What's new"** release notes, live download progress, and automatic Android installer launch.
-  - Attempts to relaunch the app automatically once the update finishes (with a tap-to-open notification fallback).
+  - Attempts to relaunch the app automatically once the update finishes.
 - **Settings menu & About**
   - Top-right overflow menu (`⋮`) with aligned segmented choice pills:
     - **Unit:** `m` | `ft` (persisted across main screen, camera watermark, and floating overlay).
@@ -83,7 +84,7 @@
 - **Network state (`ACCESS_NETWORK_STATE`)** — detect internet availability for the top-left offline badge.
 - **Camera** — capture photos inside the app with the altitude stamp.
 - **Display over other apps (`SYSTEM_ALERT_WINDOW`)** — show the optional floating altitude window.
-- **Foreground service (location) & notifications** — keep the optional overlay active and notify when updates finish.
+- **Foreground service (location) & notifications** — keep the optional overlay active and show its stop control.
 - **Install unknown apps (`REQUEST_INSTALL_PACKAGES`)** — allow user-approved in-app updates from GitHub Releases.
 - **Storage (`WRITE_EXTERNAL_STORAGE`, Android 9 and older only)** — save stamped photos to `Pictures/Altitude` on legacy Android versions.
 
